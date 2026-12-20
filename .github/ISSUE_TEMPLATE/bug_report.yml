@@ -1,0 +1,94 @@
+name: Bug Report
+description: Report a bug in Geolith Engine
+title: 'bug: '
+labels: ['bug']
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug! Please fill out the details below to help us diagnose the issue.
+
+  - type: input
+    id: version
+    attributes:
+      label: Geolith Engine version
+      description: The release tag, for example engine-v0.1.0
+      placeholder: 'engine-v0.1.0'
+    validations:
+      required: true
+
+  - type: dropdown
+    id: installation
+    attributes:
+      label: Installation method
+      description: How did you install Geolith Engine?
+      options:
+        - Downloaded release (dmg)
+        - Downloaded release (AppImage)
+        - Downloaded release (tar.gz)
+        - Built from source
+    validations:
+      required: true
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      description: Which OS are you running?
+      options:
+        - macOS Apple Silicon
+        - macOS Intel
+        - Linux x86_64
+        - Linux ARM64
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: A clear and concise description of the bug
+      placeholder: 'What happened?'
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Steps to reproduce the behavior
+      placeholder: |
+        1. Open Geolith Engine
+        2. Pick an area and press the build button
+        3. See error...
+    validations:
+      required: true
+
+  - type: textarea
+    id: data_source
+    attributes:
+      label: Data source
+      description: Which map data (Overture release, OpenStreetMap file, approximate size)?
+      render: yaml
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: |
+        Relevant logs or error messages.
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Any other context about the problem
+    validations:
+      required: false
