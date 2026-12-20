@@ -1,0 +1,20 @@
+# Dependabot runs on GitHub-hosted runners for free; it does not use the
+# org's Actions minutes, so it works while Actions billing is off.
+# https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-on-actions
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: '/'
+    schedule:
+      interval: daily
+      time: '00:00'
+    assignees:
+      - vinayakkulkarni
+    open-pull-requests-limit: 10
+    commit-message:
+      prefix: fix
+      prefix-development: chore
+      include: scope
+    groups:
+      github-actions:
+        patterns: ['*']

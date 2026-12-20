@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Documentation
+    url: https://docs.geolith.app
+    about: Check the documentation before opening an issue
+  - name: Security report
+    url: https://github.com/geolith/engine/security/advisories/new
+    about: Report a vulnerability privately; see SECURITY.md
