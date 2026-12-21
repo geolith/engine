@@ -2,8 +2,22 @@
 
 Get the files for your computer from the [latest release](../../releases/latest).
 Each platform has one or more files; the name says the version, the operating system
-and the architecture, e.g. `Geolith-Engine-0.1.0-macos-arm64.dmg`. The architecture must
+and the architecture, e.g. `Geolith-Engine-0.1.1-macos-arm64.dmg`. The architecture must
 match your computer.
+
+## What it needs
+
+The app is self-contained: it carries the builder and the data-file program it runs,
+so nothing else is installed.
+
+- **Disk.** About 150 MB for the app. Each build keeps the data it read in your
+  Application Support folder (an OpenStreetMap extract, Overture data for the area)
+  and writes the file you keep.
+- **Network.** The first build of an area downloads its data once; the next build of
+the same area reuses it. A map build also reads the world outline data (Natural Earth,
+land and water polygons, about 2.3 GB) from the app's data folder.
+- **Memory.** A small city builds in a few GB; the app shows an estimate for the area
+you pick before the build starts.
 
 ## Check the files
 
