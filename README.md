@@ -10,21 +10,32 @@ README, the install steps, the licence and the releases; the source is not here.
 
 ## Download
 
-The current release is [Geolith Engine 0.1.0](releases/tag/engine-v0.1.0); the
+The current release is [Geolith Engine 0.1.1](releases/tag/engine-v0.1.1); the
 [latest release](releases/latest) has the newest files.
 
 | Your computer | File | Install |
 | --- | --- | --- |
-| macOS, Apple silicon (arm64) | `Geolith-Engine-0.1.0-macos-arm64.dmg` | [INSTALL.md](INSTALL.md#macos) |
-| macOS, Intel (x86_64) | `Geolith-Engine-0.1.0-macos-x86_64.dmg` | [INSTALL.md](INSTALL.md#macos) |
-| Linux, x86_64 | `Geolith-Engine-0.1.0-linux-x86_64.AppImage` or `Geolith-Engine-0.1.0-linux-x86_64.tar.gz` | [INSTALL.md](INSTALL.md#linux) |
-| Linux, aarch64 | `Geolith-Engine-0.1.0-linux-aarch64.AppImage` or `Geolith-Engine-0.1.0-linux-aarch64.tar.gz` | [INSTALL.md](INSTALL.md#linux) |
+| macOS, Apple silicon (arm64) | `Geolith-Engine-0.1.1-macos-arm64.dmg` | [INSTALL.md](INSTALL.md#macos) |
+| macOS, Intel (x86_64) | `Geolith-Engine-0.1.1-macos-x86_64.dmg` | [INSTALL.md](INSTALL.md#macos) |
+| Linux, x86_64 | `Geolith-Engine-0.1.1-linux-x86_64.AppImage` or `Geolith-Engine-0.1.1-linux-x86_64.tar.gz` | [INSTALL.md](INSTALL.md#linux) |
+| Linux, aarch64 | `Geolith-Engine-0.1.1-linux-aarch64.AppImage` or `Geolith-Engine-0.1.1-linux-aarch64.tar.gz` | [INSTALL.md](INSTALL.md#linux) |
 
 Windows is not shipped in this release: there is no Windows build.
 
 Every release also carries `SHA256SUMS`, covering all of its files. See
 [INSTALL.md](INSTALL.md) for the install steps, including the one-time Open Anyway step
 on macOS.
+
+## What it needs
+
+- **Disk.** About 150 MB for the app. A build also keeps the data it read in your
+  Application Support folder and writes the file you keep: a small city is a few
+  megabytes of map, the OpenStreetMap extract of its area about a hundred.
+- **Network.** The first build of an area downloads the data of that area once (an
+  OpenStreetMap extract, and Overture data for the area); the next build of the same
+  area reuses it. A map build also reads the world outline data (Natural Earth, land and
+  water polygons, about 2.3 GB). A whole-world build downloads about 96 GB of
+  OpenStreetMap data and needs about 869 GB free on disk.
 
 ## What the first version does
 
@@ -35,10 +46,9 @@ on macOS.
 - Runs the builds on your computer.
 - Opens the built map in the app's map viewer — on macOS in this version.
 
-The Engine builds files with the `geolith` builder program (0.5.0), which it looks for
-next to the app or on the search path. The builder is not included in this release; on a
-computer without it the app opens and says that the builder was not found, so nothing
-can be built.
+The Engine carries everything it runs: the `geolith` builder (0.5.0) and
+`geolith-seam` (0.0.2) are inside the app, so there is nothing else to install. The app
+starts them from its own folder.
 
 ## Licence
 
