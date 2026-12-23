@@ -10,15 +10,14 @@ README, the install steps, the licence and the releases; the source is not here.
 
 ## Download
 
-The current release is [Geolith Engine 0.1.1](releases/tag/engine-v0.1.1); the
-[latest release](releases/latest) has the newest files.
+Get the files from the [latest release](https://github.com/geolith/engine/releases/latest).
 
 | Your computer | File | Install |
 | --- | --- | --- |
-| macOS, Apple silicon (arm64) | `Geolith-Engine-0.1.1-macos-arm64.dmg` | [INSTALL.md](INSTALL.md#macos) |
-| macOS, Intel (x86_64) | `Geolith-Engine-0.1.1-macos-x86_64.dmg` | [INSTALL.md](INSTALL.md#macos) |
-| Linux, x86_64 | `Geolith-Engine-0.1.1-linux-x86_64.AppImage` or `Geolith-Engine-0.1.1-linux-x86_64.tar.gz` | [INSTALL.md](INSTALL.md#linux) |
-| Linux, aarch64 | `Geolith-Engine-0.1.1-linux-aarch64.AppImage` or `Geolith-Engine-0.1.1-linux-aarch64.tar.gz` | [INSTALL.md](INSTALL.md#linux) |
+| macOS, Apple silicon (arm64) | `Geolith-Engine-<version>-macos-arm64.dmg` | [INSTALL.md](INSTALL.md#macos) |
+| macOS, Intel (x86_64) | `Geolith-Engine-<version>-macos-x86_64.dmg` | [INSTALL.md](INSTALL.md#macos) |
+| Linux, x86_64 | `Geolith-Engine-<version>-linux-x86_64.AppImage` or `Geolith-Engine-<version>-linux-x86_64.tar.gz` | [INSTALL.md](INSTALL.md#linux) |
+| Linux, aarch64 | `Geolith-Engine-<version>-linux-aarch64.AppImage` or `Geolith-Engine-<version>-linux-aarch64.tar.gz` | [INSTALL.md](INSTALL.md#linux) |
 
 Windows is not shipped in this release: there is no Windows build.
 
