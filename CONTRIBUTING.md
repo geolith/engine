@@ -13,14 +13,17 @@ Thanks for your interest. Bug reports, questions and pull requests are welcome.
 ## Making a change
 
 1. Fork the repository and create a branch from `main`.
-2. Make the change with tests. Remove code you replace; do not leave it
+2. Run `pnpm install`. This sets the Git hooks (husky): the pre-commit hook
+   formats staged Markdown, JSON and YAML files and lints staged JS files, the
+   commit-msg hook checks the Conventional Commits subject and the
+   Signed-off-by trailer, and the pre-push hook checks commit signatures.
+3. Make the change with tests. Remove code you replace; do not leave it
    commented out.
-3. Run the gates and paste their output in the pull request:
+4. Run the gates and paste their output in the pull request:
 
 ```bash
-cargo fmt --all -- --check
-cargo clippy --workspace --all-targets --all-features -- -D warnings
-cargo test --workspace
+pnpm format:check
+pnpm lint
 ```
 
 4. Write commits in the [Conventional Commits](https://www.conventionalcommits.org/)

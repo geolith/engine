@@ -14,10 +14,10 @@ so nothing else is installed.
   Application Support folder (an OpenStreetMap extract, Overture data for the area)
   and writes the file you keep.
 - **Network.** The first build of an area downloads its data once; the next build of
-the same area reuses it. A map build also reads the world outline data (Natural Earth,
-land and water polygons, about 2.3 GB) from the app's data folder.
+  the same area reuses it. A map build also reads the world outline data (Natural Earth,
+  land and water polygons, about 2.3 GB) from the app's data folder.
 - **Memory.** A small city builds in a few GB; the app shows an estimate for the area
-you pick before the build starts.
+  you pick before the build starts.
 
 ## Check the files
 
@@ -41,14 +41,14 @@ Files: `Geolith-Engine-<version>-macos-arm64.dmg` (Apple silicon) or
 1. Open the `.dmg`. A window opens with **Geolith Engine** and an **Applications** link.
 2. Drag **Geolith Engine** into **Applications**.
 3. Eject the disk image, then open **Geolith Engine** from Applications (or Spotlight).
-4. The first time, macOS stops it. An alert reads *"Geolith Engine.app" Not Opened —
+4. The first time, macOS stops it. An alert reads _"Geolith Engine.app" Not Opened —
    Apple could not verify "Geolith Engine.app" is free of malware that may harm your
-   Mac or compromise your privacy.* The app is ad-hoc signed, not notarized by Apple.
+   Mac or compromise your privacy._ The app is ad-hoc signed, not notarized by Apple.
    Click **Done**.
 5. Open **System Settings → Privacy & Security**, scroll to the **Security** section,
-   and click **Open Anyway** next to *"Geolith Engine.app" was blocked to protect your
-   Mac*. Confirm with Touch ID or your administrator password, and in the next dialog
-   (*Open "Geolith Engine.app"?*) click **Open Anyway**.
+   and click **Open Anyway** next to _"Geolith Engine.app" was blocked to protect your
+   Mac_. Confirm with Touch ID or your administrator password, and in the next dialog
+   (_Open "Geolith Engine.app"?_) click **Open Anyway**.
 6. The app opens. This is needed once; from then on, open it from Applications as usual.
 
 Or, from a terminal, remove the download quarantine in one step and open the app

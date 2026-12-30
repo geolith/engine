@@ -1,0 +1,7 @@
+# Refuses a push that carries a commit without a good signature. It checks the
+# commits that are on no remote yet: a new branch is checked too, and a merge
+# commit GitHub made (its key, not ours) is already on the remote and is not.
+test -z "$(git log HEAD --not --remotes --format=%G? | grep -v '^G$')" || {
+    echo "pre-push: sign every commit you push (git commit -S)." >&2
+    exit 1
+}
