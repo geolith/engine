@@ -1,0 +1,21 @@
+// House linter contract (the owner's .oxlintrc.json). Do not invent settings.
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "plugins": ["import"],
+  "categories": {
+    "correctness": "error",
+    "perf": "warn"
+  },
+  "ignorePatterns": [
+    "**/node_modules/**",
+    "**/dist/**",
+    "**/.nuxt/**",
+    "**/.output/**",
+    "**/coverage/**",
+    "**/.data/**",
+    "**/*.min.js",
+    "**/*.min.css",
+    "**/CHANGELOG.md",
+    ".worktrees/**"
+  ]
+}

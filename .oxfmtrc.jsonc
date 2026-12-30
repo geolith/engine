@@ -1,0 +1,27 @@
+// House formatter contract, mirrored verbatim from the owner's house config.
+// Do not invent settings here.
+{
+  "printWidth": 80,
+  "semi": true,
+  "singleQuote": true,
+  "tabWidth": 2,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "arrowParens": "always",
+  "endOfLine": "lf",
+  "vueIndentScriptAndStyle": true,
+  "ignorePatterns": [
+    ".nuxt",
+    ".output",
+    "dist",
+    "node_modules",
+    "coverage",
+    ".data",
+    "*.min.js",
+    "*.min.css",
+    "pnpm-lock.yaml",
+    "**/CHANGELOG.md",
+    // Git worktrees are not source.
+    ".worktrees",
+  ],
+}
