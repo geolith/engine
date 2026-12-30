@@ -43,7 +43,7 @@ on macOS.
 - Builds a place-search file (`.glx`), a directions file (`.glx`), and OpenStreetMap /
   Overture data files (GeoParquet) for DuckDB, QGIS and pandas.
 - Runs the builds on your computer.
-- Opens the built map in the app's map viewer — on macOS in this version.
+- Opens the built map in the app's map viewer, on macOS and on Linux.
 
 The Engine carries everything it runs: the `geolith` builder (0.6.0) and
 `geolith-seam` (0.0.3) are inside the app, so there is nothing else to install. The app

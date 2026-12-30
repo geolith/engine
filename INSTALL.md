@@ -93,10 +93,6 @@ tar -xzf Geolith-Engine-<version>-linux-<arch>.tar.gz
 ./geolith-engine
 ```
 
-In this version the first-run area picker's map and the in-window map view are
-macOS-only on Linux: the app builds map, place-search, directions and data files, and
-opening a map file says the map view is macOS only in this version.
-
 ## Windows
 
 There is no Windows build in this release.
