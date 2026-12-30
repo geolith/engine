@@ -45,8 +45,8 @@ on macOS.
 - Runs the builds on your computer.
 - Opens the built map in the app's map viewer — on macOS in this version.
 
-The Engine carries everything it runs: the `geolith` builder (0.5.0) and
-`geolith-seam` (0.0.2) are inside the app, so there is nothing else to install. The app
+The Engine carries everything it runs: the `geolith` builder (0.6.0) and
+`geolith-seam` (0.0.3) are inside the app, so there is nothing else to install. The app
 starts them from its own folder.
 
 ## Licence
