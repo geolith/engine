@@ -2,6 +2,30 @@
 
 The text of each release, newest first. The release page carries the same notes.
 
+## 0.1.3
+
+The area list is now every country, with India selected by default.
+
+- **Pick a country.** The area list shows all countries by name, with a search field,
+  and India is selected by default. The Monaco test area is no longer in the list.
+  Choose a country and the Engine builds that country's bounding box, for a map, a
+  place search, directions or data files. The default file name is named after the
+  country (`india-map`, `united-states-map`, ...).
+- **A country build downloads its own OpenStreetMap data** during the build, like a
+  searched place does.
+- **A place or a box still works.** Search a place by name or draw a box on the map for
+  any other area.
+
+### Known issues
+
+- **Rare crash at start on Linux Arm.** One test build of the aarch64 file stopped once
+  at start with a memory error inside the C library. 300 starts of that same build under
+  the same steps did not repeat it, and the cause is not known.
+- Whole-world builds are listed but not available in this version.
+- There is no Windows build.
+- There is no automatic update check. A new version is a new download from the release
+  page.
+
 ## 0.1.2
 
 Sign-in works, the account menu lists only what exists, and the map is drawn by the
