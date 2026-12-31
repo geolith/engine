@@ -38,8 +38,8 @@ on macOS.
 
 ## What the first version does
 
-- Builds a map file (`.pmtiles`) of an area you pick: a city searched by name, or a box
-  drawn on a map.
+- Builds a map file (`.pmtiles`) of an area you pick: a country from the list (India
+  by default), a city searched by name, or a box drawn on a map.
 - Builds a place-search file (`.glx`), a directions file (`.glx`), and OpenStreetMap /
   Overture data files (GeoParquet) for DuckDB, QGIS and pandas.
 - Runs the builds on your computer.
