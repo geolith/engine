@@ -2,6 +2,34 @@
 
 The text of each release, newest first. The release page carries the same notes.
 
+## 0.1.2
+
+Sign-in works, the account menu lists only what exists, and the map is drawn by the
+latest renderer.
+
+- **Sign in works.** The welcome screen offers Sign in, Create a free account, or
+  Continue without an account. Sign in opens the browser at the geolith console; after
+  you agree there, the app comes back signed in. The title bar shows your account name,
+  and your plan when the account has one. The account menu shows your plan, opens the
+  console, and signs you out.
+- **The account menu no longer lists features that do not exist.** The "coming" rows of
+  0.1.1 are gone. The app works fully without an account.
+- **The map is drawn by the latest renderer.** Opening a built map is faster, panning
+  and zooming use less time per frame, and large maps use less memory: a big tile's
+  geometry is held in small fixed pieces, not one growing block.
+- **On the globe, lines near the poles are the right width.** At high latitudes they
+  were several times too thick.
+
+### Known issues
+
+- **Rare crash at start on Linux Arm.** One test build of the aarch64 file stopped once
+  at start with a memory error inside the C library. 300 starts of that same build under
+  the same steps did not repeat it, and the cause is not known.
+- Whole-world builds are listed but not available in this version.
+- There is no Windows build.
+- There is no automatic update check. A new version is a new download from the release
+  page.
+
 ## 0.1.1
 
 The first release that carries the programs it runs. The Linux app now opens a window

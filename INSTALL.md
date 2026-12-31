@@ -2,7 +2,7 @@
 
 Get the files for your computer from the [latest release](../../releases/latest).
 Each platform has one or more files; the name says the version, the operating system
-and the architecture, e.g. `Geolith-Engine-0.1.1-macos-arm64.dmg`. The architecture must
+and the architecture, e.g. `Geolith-Engine-0.1.2-macos-arm64.dmg`. The architecture must
 match your computer.
 
 ## What it needs
