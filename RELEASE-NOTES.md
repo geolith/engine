@@ -2,6 +2,29 @@
 
 The text of each release, newest first. The release page carries the same notes.
 
+## 0.1.4
+
+The map is drawn by the latest renderer, with the globe pole fixes.
+
+- **On the globe, the poles are right.** At low zoom the south water ring was
+  missing and the North Pole showed a white disc. The renderer now asks the lowest
+  tile zoom on the globe, as the flat map does, and the polar caps no longer take
+  the colour of a coast line drawn along the map's edge.
+- **The window toolkit and every other dependency are on their latest release.** Rune
+  moves to its latest commit on the `dev` branch, and the other libraries move to
+  their latest releases.
+- **The country picker, sign-in and the rest of 0.1.3 are unchanged.**
+
+### Known issues
+
+- **Rare crash at start on Linux Arm.** One test build of the aarch64 file stopped once
+  at start with a memory error inside the C library. 300 starts of that same build under
+  the same steps did not repeat it, and the cause is not known.
+- Whole-world builds are listed but not available in this version.
+- There is no Windows build.
+- There is no automatic update check. A new version is a new download from the release
+  page.
+
 ## 0.1.3
 
 The area list is now every country, with India selected by default.
