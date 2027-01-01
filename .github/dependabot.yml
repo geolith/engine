@@ -3,7 +3,10 @@
 # https://docs.github.com/en/code-security/concepts/supply-chain-security/dependabot-on-actions
 version: 2
 updates:
-  - package-ecosystem: github-actions
+  # No github-actions entry: this repository has no workflow files, so the
+  # github-actions updater failed on every daily run. The npm ecosystem covers
+  # pnpm: it detects pnpm-lock.yaml and updates package.json and the lockfile.
+  - package-ecosystem: npm
     directory: '/'
     schedule:
       interval: daily
@@ -16,5 +19,5 @@ updates:
       prefix-development: chore
       include: scope
     groups:
-      github-actions:
+      npm:
         patterns: ['*']
