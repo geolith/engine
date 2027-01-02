@@ -2,6 +2,38 @@
 
 The text of each release, newest first. The release page carries the same notes.
 
+## 0.2.0
+
+The Engine is now the Blood app over the same map renderer and the same builder: the
+build screen runs the real build, settings are remembered, and sign-in works.
+
+- **The build is real.** The build screen starts the `geolith` builder inside the app for
+  the area you picked and follows the builder's own log: the five steps, each step's
+  percentage and time, the elapsed clock, a rough time left from what was measured, and
+  the builder's own messages. Cancel asks first, stops the builder, and no map file is
+  written.
+- **The built map opens in the app.** When a build finishes, Open the file on the map
+  shows the map you made in the map viewer (pan, zoom, light and dark).
+- **Settings are remembered.** The theme, the last country and area, the recent map files
+  and the window size are kept in `settings.json`; the Welcome screen lists your recent
+  map files.
+- **Sign in works.** The welcome screen offers Sign in, Create a free account and
+  Continue without an account. Sign in opens the console in your browser; after you agree
+  there, the app comes back signed in. The panel shows your account name and plan; the
+  account menu shows your plan, opens the console, and signs you out. The sign-in is
+  kept in the macOS Keychain.
+
+### Known issues
+
+- **macOS on Apple silicon (arm64) only.** There is no Intel macOS package and no Linux
+  package in this release; there is no Windows build.
+- **Search, directions and data-file builds are not in this version.** The What screen
+  lists them and says they come after a map is chosen.
+- **A city pick uses the bundled India city list.** Other countries build their whole
+  box.
+- There is no automatic update check. A new version is a new download from the release
+  page.
+
 ## 0.1.4
 
 The map is drawn by the latest renderer, with the globe pole fixes.
